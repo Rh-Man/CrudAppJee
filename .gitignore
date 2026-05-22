@@ -1,0 +1,22 @@
+# Fichiers compilés
+build/
+*.class
+
+# Fichiers Eclipse
+.classpath
+.project
+.settings/
+bin/
+
+# Fichiers macOS
+.DS_Store
+
+# Credentials — ne jamais committer
+src/main/java/db.properties
+
+# Logs Tomcat
+logs/
+
+# Fichiers temporaires
+*.tmp
+*.log
